@@ -2,6 +2,7 @@
 
 // Average of a list of utilization percentages.
 function averageUtilization(values) {
+  if (values.length === 0) return 0;
   const sum = values.reduce((a, b) => a + b, 0);
   return sum / values.length;
 }
