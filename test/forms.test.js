@@ -1,0 +1,12 @@
+const test = require("node:test");
+const assert = require("node:assert");
+const { individualPassForm, familyPassForm } = require("../src/forms");
+
+test("individual pass has a fee waiver checkbox", () => {
+  const f = individualPassForm().fields.find((x) => x.name === "feeWaiverRequested");
+  assert.strictEqual(f.type, "checkbox");
+});
+
+test("family pass asks for household size", () => {
+  assert.ok(familyPassForm().fields.some((x) => x.name === "householdSize"));
+});
