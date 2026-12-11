@@ -7,6 +7,8 @@ test("individual pass has a fee waiver checkbox", () => {
   assert.strictEqual(f.type, "checkbox");
 });
 
-test("family pass asks for household size", () => {
-  assert.ok(familyPassForm().fields.some((x) => x.name === "householdSize"));
+test("family pass has a fee waiver checkbox", () => {
+  const f = familyPassForm().fields.find((x) => x.name === "feeWaiverRequested");
+  assert.strictEqual(f.type, "checkbox");
+  assert.strictEqual(f.label, "Request fee waiver");
 });

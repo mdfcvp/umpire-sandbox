@@ -17,6 +17,7 @@ function familyPassForm() {
       { name: "primaryContact", type: "text", required: true },
       { name: "email", type: "email", required: true },
       { name: "householdSize", type: "number", required: true },
+      { name: "feeWaiverRequested", type: "checkbox", label: "Request fee waiver" },
     ],
   };
 }
