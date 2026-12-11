@@ -1,0 +1,41 @@
+# Umpire settings for this repo. Drafted by `umpire init`; review it like any other change.
+version: 1
+enabled: true
+
+jira:
+  projects: ["GAUNTLET"]
+  components: []
+
+toolchain:
+  image: "umpire-base:1"
+  setup: null
+  services: []
+
+commands:
+  build: null
+  test: "npm test"
+  lint: "npm run lint"
+  typecheck: null
+
+limits:
+  max_diff_lines: 400
+  max_files_changed: 20
+  max_fix_loops: 3
+  max_revise_rounds: 3
+
+risk:
+  high_paths:
+    - "src/pricing.js"
+  forbidden_paths:
+    - ".github/workflows/**"
+    - ".umpire/config.yml"
+
+# shadow: triage and a plan only. full: the whole pipeline.
+mode: full
+
+review:
+  reviewers: []
+  pr_labels: ["umpire"]
+
+network:
+  egress_allow: []
