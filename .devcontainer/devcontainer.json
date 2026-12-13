@@ -1,0 +1,4 @@
+{
+  "name": "toy-rec-app",
+  "build": { "dockerfile": "Dockerfile" }
+}
