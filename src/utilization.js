@@ -7,4 +7,10 @@ function averageUtilization(values) {
   return sum / values.length;
 }
 
-module.exports = { averageUtilization };
+// Maximum of a list of utilization percentages.
+function maxUtilization(values) {
+  if (values.length === 0) return 0;
+  return Math.max(...values);
+}
+
+module.exports = { averageUtilization, maxUtilization };
