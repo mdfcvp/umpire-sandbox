@@ -5,7 +5,7 @@ function individualPassForm() {
     fields: [
       { name: "fullName", type: "text", required: true },
       { name: "email", type: "email", required: true },
-      { name: "phone", type: "text" },
+      { name: "phone", type: "text", required: false },
       { name: "feeWaiverRequested", type: "checkbox", label: "Request fee waiver" },
     ],
   };

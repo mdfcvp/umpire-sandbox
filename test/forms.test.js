@@ -25,5 +25,5 @@ test("individual pass has an optional phone field after email", () => {
   assert.strictEqual(phoneIndex, emailIndex + 1, "phone should come after email");
   const phone = fields[phoneIndex];
   assert.strictEqual(phone.type, "text");
-  assert.strictEqual(phone.required, undefined);
+  assert.strictEqual(phone.required, false);
 });
